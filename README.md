@@ -1,2 +1,0 @@
-# paperpointer
-Paperpointer Document Search
