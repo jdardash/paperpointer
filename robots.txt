@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://jdardash.github.io/paperpointer/sitemap.xml
+Sitemap: https://paperpointer.jdardash.workers.dev/sitemap.xml
